@@ -1,0 +1,50 @@
+.app {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.weather-card {
+  background-color: white;
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.weather-main h1 {
+  font-size: 48px;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.detail {
+  background-color: #f0f5fa;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.detail strong {
+  display: block;
+  margin-top: 8px;
+}
