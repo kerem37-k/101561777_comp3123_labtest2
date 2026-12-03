@@ -1,16 +1,81 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Weather Dashboard
 
-Currently, two official plugins are available:
+## Student Information
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Student ID: 101561777
+- Course: COMP3123
+- Lab Test 2
 
-## React Compiler
+## About My Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I created a simple weather application using React.
+My application allows users to search for a city
+and see its current weather information.
 
-## Expanding the ESLint configuration
+## Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+I used the following technologies:
+
+- React
+- Vite
+- Axios
+- RxJS
+- CSS
+- Open-Meteo API
+
+## Features
+
+In my application, users can see:
+
+- City and country
+- Current temperature
+- Weather condition and icon
+- Feels like temperature
+- Humidity
+- Wind speed
+- Pressure
+- Daily minimum and maximum temperature
+- Cloudiness
+
+## API
+
+I first tried to use the OpenWeatherMap API,
+but my API key did not work.
+
+I decided to use the Open-Meteo API because
+it does not require an API key.
+
+I used OpenWeatherMap for the weather icons.
+
+## How to Run
+
+1. Clone my repository.
+2. Run `npm install`.
+3. Run `npm run dev`.
+4. Open the localhost URL in your browser.
+
+## API Testing
+
+I tested both API endpoints using Postman.
+Both requests returned 200 OK.
+
+## Screenshots
+
+### Toronto
+
+I tested the weather information for Toronto.
+
+![Toronto](screenshots/toronto.png)
+
+### Istanbul
+
+I searched for Istanbul and checked the weather information.
+
+![Istanbul](screenshots/istanbul.png)
+
+### London
+
+I searched for London to test the search feature.
+
+![London](screenshots/london.png)
