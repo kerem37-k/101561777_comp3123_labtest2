@@ -79,3 +79,11 @@ I searched for Istanbul and checked the weather information.
 I searched for London to test the search feature.
 
 ![London](screenshots/london.png)
+
+## Live Application
+
+I deployed my application using Vercel.
+
+https://101561777-comp3123-labtest2.vercel.app 
+
+
